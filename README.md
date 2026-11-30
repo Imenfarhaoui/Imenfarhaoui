@@ -4,7 +4,7 @@
 
 **Full Stack Software Engineer · Java, Spring Boot, React & TypeScript**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/imane-farhaoui-1b9134424)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imane-farhaoui-1b9134424/)
 [![GitHub](https://img.shields.io/badge/GitHub-Imenfarhaoui-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Imenfarhaoui)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:imanefarhaoui12@gmail.com)
 
