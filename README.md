@@ -1,76 +1,150 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Full+Stack+Software+Engineer;Java+%7C+Spring+Boot+%7C+React;Building+SaaS+%26+AI-powered+Applications)
-</div><div align="center">Imane Farhaoui
-Full Stack Software Engineer | Java & Spring Boot | React & TypeScript
-Building reliable web applications, SaaS products, and AI-powered experiences.
+# Hi, I'm Imane Farhaoui 👋
 
+**Full Stack Software Engineer · Java, Spring Boot, React & TypeScript**
 
-
-👩‍💻 About me
-- Full Stack Software Engineer focused on Java, Spring Boot, React, and TypeScript.
-- Interested in clean architecture, API design, multi-tenant SaaS, and reliable backend systems.
-- Exploring practical AI integration with Python, FastAPI, and LLM-based applications.
-- I enjoy taking products from an idea to a working application: design, implementation, testing, and deployment.
-- Currently strengthening my skills in software engineering, AI, and data-oriented systems.
-What I value: readable code, thoughtful architecture, useful products, automated tests, and continuous learning.
-
-⭐ Featured project — DevPulse
-<div align="center">🟣 DevPulse — SaaS Monitoring & Incident Management
-Monitor applications, detect failures early, and manage incidents from one unified platform.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[![GitHub](https://img.shields.io/badge/GitHub-Imenfarhaoui-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Imenfarhaoui)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
 
 </div>
-DevPulse is an observability and incident orchestration platform designed around practical engineering operations.
-Capability	What it does
-Multi-tenancy & RBAC	Organization-level isolation, JWT authentication, refresh tokens, and role-based permissions
-Application monitoring	Configurable HTTP health checks, schedules, timeouts, and latency measurements
-Incident lifecycle	Automatic incident creation and recovery based on consecutive check results
-Alerting	Email and webhook notifications with cooldowns and delivery history
-SLA analytics	Availability windows, uptime metrics, and latency trends
-Real-time updates	Live status changes through WebSocket (STOMP over SockJS)
-Administration	Platform-level statistics and security audit history
 
-DevPulse technology stack
-## 🚀 DevPulse
+---
 
-![DevPulse Dashboard](./assets/devpulse-dashboard.png)
+## 👨‍💻 About Me
 
-![DevPulse Monitoring](./assets/devpulse-monitoring.png)
+- Full Stack Software Engineer focused on **Java, Spring Boot, React, and TypeScript**.
+- Interested in **clean architecture, API design, multi-tenant SaaS, and reliable backend systems**.
+- Exploring practical AI integration with **Python, FastAPI, and LLM-based applications**.
+- I enjoy taking products from an idea to a working application: **design, implementation, testing, and deployment**.
+- Currently strengthening my skills in **software engineering, AI, and data-oriented systems**.
 
-![DevPulse Incident Management](./assets/devpulse-incidents.png)
+> **What I value:** readable code, thoughtful architecture, useful products, automated tests, and continuous learning.
 
-![DevPulse Analytics](./assets/devpulse-analytics.png)
+---
 
-See the DevPulse repository for implementation details, setup instructions, and current project status.
+## ⭐ Featured Project — Easy-Peasy (Food Waste Reduction Platform)
 
-🧰 Tech toolbox
+> **🌱 Easy-Peasy — Anti-Food Waste Web & Mobile Platform**
+> *Connecting local merchants with customers to rescue surplus food, reduce waste, and make sustainable choices effortless.*
 
-![Java](https://img.shields.io/badge/Java-23-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+Easy-Peasy is a full-stack, multi-platform ecosystem combining a **Spring Boot REST API**, a **React Merchant & Admin Web Portal**, and a **Flutter Customer Mobile App** with geolocation and an integrated **AI Assistant**.
+
+### ✨ Key Capabilities
+
+| Module | What It Does |
+| :--- | :--- |
+| **Merchant Web Portal** | Publish and manage discounted surplus food baskets, track customer orders, and view onboarding steps |
+| **Easy-Peasy AI (Web)** | AI assistant that helps merchants generate surplus food offers from available ingredients |
+| **Customer Mobile App** | Discover nearby offers with geolocation, reserve baskets, track order status, and navigate to pickup |
+| **Chef IA (Mobile)** | AI recipe generator that suggests step-by-step recipes from rescued ingredients |
+| **Eco Impact & Profile** | Tracks eco points, food rescues, CO₂ saved, favorite merchants, and account settings |
+| **Security & Multi-Language** | JWT authentication, role-based access control, and multi-language (`i18n`) support |
+
+### 🛠️ Tech Stack
+
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_3.5-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security_&_JWT-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+### 📸 Application Preview
+
+#### 🌐 Web Portal (Merchants & AI Assistant)
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/easy-peasy-web-offers.png" alt="Merchant Offers Management" width="100%" /><br />
+      <sub><b>Manage Offers</b> — Publish and edit surplus food baskets</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/easy-peasy-web-ai.png" alt="Easy Peasy AI Assistant" width="100%" /><br />
+      <sub><b>Easy Peasy AI</b> — Generate offers from surplus ingredients</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/easy-peasy-web-orders.png" alt="Customer Orders" width="100%" /><br />
+      <sub><b>Customer Orders</b> — Track pending & completed reservations</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/easy-peasy-web-login.png" alt="Merchant Login" width="100%" /><br />
+      <sub><b>Merchant Portal</b> — Secure authentication & onboarding</sub>
+    </td>
+  </tr>
+</table>
+
+#### 📱 Mobile App (Customers & Chef IA)
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="assets/easy-peasy-mobile-explore.png" alt="Explore Nearby Offers" width="100%" /><br />
+      <sub><b>Explore</b> — Nearby offers</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/easy-peasy-mobile-orders.png" alt="My Reservations" width="100%" /><br />
+      <sub><b>My Orders</b> — Track & navigate</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/easy-peasy-mobile-chef-ai.png" alt="Chef IA Recipes" width="100%" /><br />
+      <sub><b>Chef IA</b> — AI recipe ideas</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/easy-peasy-mobile-profile.png" alt="Eco Impact Profile" width="100%" /><br />
+      <sub><b>Profile</b> — Eco points & CO₂ saved</sub>
+    </td>
+  </tr>
+</table>
+
+👉 **[Explore the Easy-Peasy Repository →](https://github.com/Imenfarhaoui/Easy-Peasy-Application-anti-gaspillage-alimentaire-web-mobile-)**
+
+---
+
+## 🧰 Tech Toolbox
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
+**Also working with:** `Spring Security` · `Spring Data JPA` · `Hibernate` · `Flyway` · `REST APIs` · `WebSockets` · `JUnit 5` · `Mockito` · `Recharts`
 
-Also working with: Spring Security, Spring Data JPA, Hibernate, Flyway, REST APIs, WebSockets, JUnit 5, Mockito, and Recharts.
-🧪 More projects
-Project	Description	Technologies
-Food Waste Reduction App	Web and mobile application connecting merchants with customers to reduce food waste.	Flutter, Java, JavaScript
-Attestation Module	Odoo module for creating, validating, and managing accounting attestations.	Python, Odoo
-Chronic App	Backend for a healthcare-record application.	Java
-Chronic Frontend	Frontend for the healthcare-record application.	JavaScript
-TaskManager	Simple task-management application.	Java
+---
 
+## 🧪 More Projects
 
-📈 GitHub activity
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| **DevPulse** | SaaS monitoring & incident management platform with multi-tenancy, health checks, SLA analytics, and WebSockets. | `Java` `Spring Boot` `React` `TypeScript` `PostgreSQL` `Redis` |
+| **Attestation Module** | Odoo module for creating, validating, and managing accounting attestations. | `Python` `Odoo` |
+| **Chronic App** | Backend for a healthcare-record application. | `Java` |
+| **Chronic Frontend** | Frontend for the healthcare-record application. | `JavaScript` |
+| **TaskManager** | Simple task-management application. | `Java` |
+
+---
+
+## 📈 GitHub Activity
+
 <div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Imenfarhaoui&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Imenfarhaoui&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+</div>
 
+---
 
-</div>🤝 Let's connect
-I'm always interested in discussing software engineering, SaaS products, backend architecture, and practical AI applications.
+## 🤝 Let's Connect
 
+I'm always interested in discussing **software engineering**, **SaaS products**, **backend architecture**, and **practical AI applications**.
 
 Thanks for stopping by! Feel free to explore my repositories. ✨
