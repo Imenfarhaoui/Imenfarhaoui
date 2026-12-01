@@ -82,20 +82,31 @@ Easy-Peasy is a full-stack, multi-platform ecosystem combining a **Spring Boot R
 <table>
   <tr>
     <td align="center" width="25%">
-      <img src="assets/easy-peasy-mobile-explore.png" alt="Explore Nearby Offers" width="100%" /><br />
-      <sub><b>Explore</b> — Nearby offers</sub>
+     <img width="459" height="771" alt="Screenshot 2026-05-28 165212" src="https://github.com/user-attachments/assets/7129c9ec-0cde-4bcb-90b0-40ff90e6c352" /><br />
     </td>
     <td align="center" width="25%">
-      <img src="assets/easy-peasy-mobile-orders.png" alt="My Reservations" width="100%" /><br />
-      <sub><b>My Orders</b> — Track & navigate</sub>
+      <img width="1893" height="876" alt="Screenshot 2026-05-26 083217" src="https://github.com/user-attachments/assets/1758f364-64f3-47b5-acba-76c182796ae6" /><br />
     </td>
     <td align="center" width="25%">
-      <img src="assets/easy-peasy-mobile-chef-ai.png" alt="Chef IA Recipes" width="100%" /><br />
-      <sub><b>Chef IA</b> — AI recipe ideas</sub>
+      <img width="389" height="308" alt="Screenshot 2026-06-20 032634" src="https://github.com/user-attachments/assets/8c41b21c-d1e8-4614-986d-16c215b496e0" /><br />
     </td>
     <td align="center" width="25%">
-      <img src="assets/easy-peasy-mobile-profile.png" alt="Eco Impact Profile" width="100%" /><br />
-      <sub><b>Profile</b> — Eco points & CO₂ saved</sub>
+      <img width="1909" height="878" alt="Screenshot 2026-05-26 083007" src="https://github.com/user-attachments/assets/bda6bf8c-8b4e-41b9-989b-173142b2e1d3" /><br />
+    </td>
+    <td align="center" width="25%">
+      <img width="143" height="260" alt="Screenshot 2026-06-20 031942" src="https://github.com/user-attachments/assets/103ded24-cac5-4d1c-9940-f92d8f08db75" /><br />
+    </td>
+    <td align="center" width="25%">
+      <img width="1916" height="884" alt="Screenshot 2026-05-26 082907" src="https://github.com/user-attachments/assets/22a6ac12-c689-4ad8-889d-214316161f5f" /><br />
+    </td>
+     <td align="center" width="25%">
+      <img width="338" height="269" alt="Screenshot 2026-06-20 033046" src="https://github.com/user-attachments/assets/38c81d97-0ad3-48b9-8025-8d0aaa694ec3" /><br />
+    </td>
+     <td align="center" width="25%">
+      <img width="278" height="257" alt="Screenshot 2026-06-20 033335" src="https://github.com/user-attachments/assets/ed673c39-1568-4062-a7eb-259b4add2b2d" /><br />
+    </td>
+    <td align="center" width="25%">
+      <img width="368" height="746" alt="Screenshot 2026-06-01 022837" src="https://github.com/user-attachments/assets/6348003a-cf3f-46b9-9e5a-409307ec7562" /><br />
     </td>
   </tr>
 </table>
