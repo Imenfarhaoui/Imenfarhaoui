@@ -59,7 +59,7 @@ Easy-Peasy is a full-stack, multi-platform ecosystem combining a **Spring Boot R
   <tr>
     <td align="center" width="50%">
       <img width="1825" height="879" alt="Screenshot 2026-05-26 083058" src="https://github.com/user-attachments/assets/7ce4ca79-a294-4c0c-9216-2cf952417312" />
-<<br />
+<br />
       <sub><b>Manage Offers</b> — Publish and edit surplus food baskets</sub>
     </td>
     <td align="center" width="50%">
@@ -100,15 +100,6 @@ Easy-Peasy is a full-stack, multi-platform ecosystem combining a **Spring Boot R
      <td align="center" width="25%">
       <img width="338" height="269" alt="Screenshot 2026-06-20 033046" src="https://github.com/user-attachments/assets/9ced10fa-6e16-4274-9a08-c2e33168a879" />
 <br />
-    </td>
-     <td align="center" width="25%">
-      <img width="278" height="257" alt="Screenshot 2026-06-20 033335" src="https://github.com/user-attachments/assets/e1db0669-cc19-4a75-b463-3b083ac55352" />
-<br />
-    </td>
-    <td align="center" width="25%">
-      <img width="174" height="371" alt="Screenshot 2026-06-18 125511" src="https://github.com/user-attachments/assets/84c8d140-2003-4917-a3a4-c7c59a0555a1" />
-<br />
-    </td>
   </tr>
 </table>
 
